@@ -57,7 +57,7 @@ These are stored in `/src/lib/levels.ts`.
 The `waves` and `derivedWaves` properties work the same as for demonstrations.
 
 ```js
-    waves: [new WaveModel(null, null, null, null, { color: '#0044ff80' })],
+    waves: [new WaveModel(null, null, null, null, { color: '#0044ff80' })], // 'null' indicates a variable the user must enter
     derivedWaves: (waves) => [new SuperposedWave(waves, { color: 'black' })],
 ```
 
