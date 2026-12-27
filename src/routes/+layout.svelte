@@ -35,11 +35,11 @@
 		},
 		{
 			type: 'section',
-			label: 'Exersizes',
-			url: resolve('/exersizes/[index]', { index: '0' }),
+			label: 'Exersises',
+			url: resolve('/exersise/[index]', { index: '0' }),
 			items: levels.map((level) => ({
 				label: (level.index + 1).toString() + '. ' + level.name,
-				url: resolve('/exersizes/[index]', { index: level.index.toString() })
+				url: resolve('/exersise/[index]', { index: level.index.toString() })
 			})),
 			showItems: page.data.level !== undefined
 		}

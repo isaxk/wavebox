@@ -13,6 +13,6 @@ export const load: PageLoad = ({ params }) => {
 	return {
 		level: level,
 		title: level.name,
-		sectionTitle: `Exersize ${level.index + 1}/${levels.length}`
+		sectionTitle: `Exersise ${level.index + 1}/${levels.length}`
 	};
 };

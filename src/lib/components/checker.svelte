@@ -60,7 +60,7 @@
 	<div class="flex w-full items-center gap-2">
 		{#if level.index > 0}
 			<button
-				onclick={() => goto(resolve('/exersizes/[index]', { index: (level.index - 1).toString() }))}
+				onclick={() => goto(resolve('/exersise/[index]', { index: (level.index - 1).toString() }))}
 				class="border border-black bg-white/80 px-4 py-2 text-black"
 			>
 				Previous
@@ -74,7 +74,7 @@
 				<button
 					class="animate-pulse border border-black bg-black px-4 py-2 text-white"
 					onclick={() =>
-						goto(resolve('/exersizes/[index]', { index: (level.index + 1).toString() }))}
+						goto(resolve('/exersise/[index]', { index: (level.index + 1).toString() }))}
 				>
 					Next
 				</button>
